@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111778769227",
+    "project_id": "leshlet-b5e5d",
+    "storage_bucket": "leshlet-b5e5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111778769227:android:eb4c8f2a57e1e15ef120ce",
+        "android_client_info": {
+          "package_name": "com.leshlet.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQyQp3Fh2KTYfowQFclUS4CkIzOWTtjT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
